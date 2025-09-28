@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<!--
+    Main FXML Layout File
+    
+    Key Learning Points:
+    1. fx:controller - Links this FXML to our Spring-managed controller
+    2. fx:id - Creates references that can be injected with @FXML
+    3. onAction - Links buttons to controller methods
+    4. styleClass - CSS class references for styling
+    5. Layout containers (BorderPane, VBox, HBox) for responsive design
+-->
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="com.example.springbootjfx.controller.MainController">
+    
+    <!-- Top Section: Title -->
+    <top>
+        <VBox alignment="CENTER" spacing="10">
+            <padding>
+                <Insets top="20" right="20" bottom="10" left="20"/>
+            </padding>
+            <Label fx:id="titleLabel" text="🌱 Spring Boot + JavaFX Learning App" 
+                   styleClass="title-label"/>
+            <Label text="Learn Dependency Injection and IoC in Action!" 
+                   styleClass="subtitle-label"/>
+        </VBox>
+    </top>
+
+    <!-- Center Section: Main Content -->
+    <center>
+        <VBox alignment="CENTER" spacing="30" prefWidth="500" prefHeight="400">
+            <padding>
+                <Insets top="30" right="30" bottom="30" left="30"/>
+            </padding>
+            
+            <!-- Greeting Section - Demonstrates Spring Service Usage -->
+            <VBox alignment="CENTER" spacing="15" styleClass="demo-section">
+                <Label text="🎯 Greeting Service Demo" styleClass="section-title"/>
+                <Label text="This demonstrates Spring's @Autowired dependency injection" 
+                       styleClass="explanation-label" wrapText="true"/>
+                
+                <HBox alignment="CENTER" spacing="10">
+                    <TextField fx:id="nameInput" promptText="Enter your name" 
+                               prefWidth="180" styleClass="name-input"/>
+                    <Button fx:id="greetButton" text="Say Hello" 
+                            onAction="#handleGreeting" styleClass="primary-button"/>
+                </HBox>
+                
+                <Label fx:id="greetingLabel" text="Enter your name and click 'Say Hello'" 
+                       styleClass="greeting-label" wrapText="true" maxWidth="400"/>
+            </VBox>
+
+            <!-- Separator -->
+            <Separator prefWidth="400"/>
+
+            <!-- Counter Section - Demonstrates State Management -->
+            <VBox alignment="CENTER" spacing="15" styleClass="demo-section">
+                <Label text="🔢 Counter Service Demo" styleClass="section-title"/>
+                <Label text="This shows how Spring manages singleton services with state" 
+                       styleClass="explanation-label" wrapText="true"/>
+                
+                <Label fx:id="counterLabel" text="Count: 0" styleClass="counter-label"/>
+                
+                <HBox alignment="CENTER" spacing="15">
+                    <Button fx:id="decrementButton" text="➖" 
+                            onAction="#handleDecrement" styleClass="counter-button decrement"/>
+                    <Button fx:id="resetButton" text="🔄 Reset" 
+                            onAction="#handleReset" styleClass="reset-button"/>
+                    <Button fx:id="incrementButton" text="➕" 
+                            onAction="#handleIncrement" styleClass="counter-button increment"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </center>
+
+    <!-- Bottom Section: Learning Notes -->
+    <bottom>
+        <VBox alignment="CENTER" spacing="5">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+            <Label text="💡 Key Concepts: @Controller, @Autowired, @FXML, Spring IoC Container" 
+                   styleClass="footer-label"/>
+            <Label text="Check the console for Spring Boot logs and debugging information!" 
+                   styleClass="footer-label"/>
+        </VBox>
+    </bottom>
+
+</BorderPane>

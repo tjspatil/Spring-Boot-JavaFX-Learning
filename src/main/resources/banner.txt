@@ -1,0 +1,16 @@
+  ____             _               ____              _     
+ / ___| _ __  _ __(_)_ __   __ _  | __ )  ___   ___ | |_   
+ \___ \| '_ \| '__| | '_ \ / _` | |  _ \ / _ \ / _ \| __|  
+  ___) | |_) | |  | | | | | (_| | | |_) | (_) | (_) | |_   
+ |____/| .__/|_|  |_|_| |_|\__, | |____/ \___/ \___/ \__|  
+       |_|                 |___/                           
+                     _                  _____  __  __
+                    | | __ ___   ____ _|  ___| \ \/ /
+                 _  | |/ _` \ \ / / _` | |_     \  / 
+                | |_| | (_| |\ V / (_| |  _|    /  \ 
+                 \___/ \__,_| \_/ \__,_|_|     /_/\_\
+
+  :: Spring Boot JavaFX Learning App :: (${spring.application.version:1.0.0})
+
+🌱 Learn Spring Boot concepts with hands-on JavaFX examples!
+📚 Topics: Dependency Injection, IoC, Services, Controllers, and more...
